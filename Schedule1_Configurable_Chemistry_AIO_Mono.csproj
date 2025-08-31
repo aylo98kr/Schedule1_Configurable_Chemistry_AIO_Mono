@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+        <TargetFramework>net472</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+	    <LangVersion>10.0</LangVersion>
+	    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+	</PropertyGroup>
+
+<ItemGroup>
+  <Reference Include="0Harmony">
+    <HintPath>libs\0Harmony.dll</HintPath>
+  </Reference>
+  <Reference Include="Assembly-CSharp">
+    <HintPath>libs\Assembly-CSharp.dll</HintPath>
+  </Reference>
+  <Reference Include="FishNet.Runtime">
+    <HintPath>libs\FishNet.Runtime.dll</HintPath>
+  </Reference>
+  <Reference Include="MelonLoader">
+    <HintPath>libs\MelonLoader.dll</HintPath>
+  </Reference>
+  <Reference Include="UnityEngine.CoreModule">
+    <HintPath>libs\UnityEngine.CoreModule.dll</HintPath>
+  </Reference>
+</ItemGroup>
+</Project>

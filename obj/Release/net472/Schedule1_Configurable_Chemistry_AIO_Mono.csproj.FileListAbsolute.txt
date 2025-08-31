@@ -1,0 +1,13 @@
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.pdb
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\0Harmony.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\Assembly-CSharp.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\FishNet.Runtime.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\MelonLoader.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\bin\Release\net472\UnityEngine.CoreModule.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.csproj.AssemblyReference.cache
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.csproj.CoreCompileInputs.cache
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule.C680F7B4.Up2Date
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.dll
+C:\Users\Ragec\Desktop\Mr. Bones Workshop\C Sharp Modding\stablewip builds\Schedule1_Configurable_Chemistry_AIO_Mono\obj\Release\net472\Schedule1_Configurable_Chemistry_AIO_Mono.pdb
